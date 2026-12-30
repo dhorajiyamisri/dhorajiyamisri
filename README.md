@@ -88,15 +88,20 @@ Hello! I'm Misari, an aspiring **AI/ML Engineer** passionate about Machine Learn
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+## 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=dhorajiyamisri&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170"/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dhorajiyamisri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhorajiyamisri&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhorajiyamisri&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dhorajiyamisri&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
 
-<img src="https://streak-stats.demolab.com?user=dhorajiyamisri&theme=tokyonight&hide_border=true" height="170"/>
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhorajiyamisri&theme=tokyo-night&hide_border=true" width="95%"/>
+</p>
 
 ### 📈 Contribution Activity
 
