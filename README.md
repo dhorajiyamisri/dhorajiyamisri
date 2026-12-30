@@ -82,6 +82,26 @@ Hello! I'm Misari, an aspiring **AI/ML Engineer** passionate about Machine Learn
 
 🔗 [View Project on GitHub](https://github.com/dhorajiyamisri/DL_PR5-Sentiment-Analysis)
 
+### 🛍️ Mall Shopper Segmentation
+Customer segmentation using Unsupervised Machine Learning to identify customer groups and shopping patterns.
+
+**Tech:** Python | Pandas | NumPy | Scikit-learn
+
+### 🎯 Smart Outcome Predictor
+A predictive machine learning system using ensemble models such as AdaBoost, Stacking and Soft Voting.
+
+**Tech:** Python | Pandas | Scikit-learn | Machine Learning
+
+### 🏙️ NYC 311 Civic Issue Tracker
+Data analysis project exploring NYC 311 service requests, data preprocessing and resolution-time analysis.
+
+**Tech:** Python | Pandas | NumPy | Matplotlib
+
+### 🌐 MultiModal AI System
+An AI system combining image, audio and pose classification tasks.
+
+**Tech:** Python | TensorFlow | OpenCV | Deep Learning
+
 ---
 
 ---
@@ -97,10 +117,6 @@ Hello! I'm Misari, an aspiring **AI/ML Engineer** passionate about Machine Learn
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dhorajiyamisri&theme=tokyonight&hide_border=true" width="70%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhorajiyamisri&theme=tokyo-night&hide_border=true" width="95%"/>
 </p>
 
 ### 📈 Contribution Activity
